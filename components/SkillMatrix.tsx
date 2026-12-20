@@ -4,10 +4,11 @@ import { useRef, type CSSProperties } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap } from "@/lib/gsapSetup";
 import { revealOnView } from "@/lib/viewAnim";
-import { skillGroups } from "@/lib/data";
+import { useContent } from "@/lib/content-context";
 import SectionHeading from "./SectionHeading";
 
 export default function SkillMatrix() {
+  const { skillGroups } = useContent();
   const rootRef = useRef<HTMLElement>(null);
 
   useGSAP(

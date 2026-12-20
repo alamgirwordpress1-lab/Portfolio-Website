@@ -3,11 +3,12 @@
 import { useRef, useState } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap, SplitText } from "@/lib/gsapSetup";
-import { site } from "@/lib/data";
+import { useContent } from "@/lib/content-context";
 import MagneticButton from "./MagneticButton";
 import CardGlobe from "./CardGlobe";
 
 export default function Contact() {
+  const { site } = useContent();
   const rootRef = useRef<HTMLElement>(null);
   const [copied, setCopied] = useState(false);
 

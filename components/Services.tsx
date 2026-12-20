@@ -4,7 +4,7 @@ import { useRef, type CSSProperties } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap } from "@/lib/gsapSetup";
 import { revealOnView } from "@/lib/viewAnim";
-import { services } from "@/lib/data";
+import { useContent } from "@/lib/content-context";
 import SectionHeading from "./SectionHeading";
 
 function ServiceIcon({ kind }: { kind: string }) {
@@ -87,6 +87,7 @@ function ServiceIcon({ kind }: { kind: string }) {
 }
 
 export default function Services() {
+  const { services } = useContent();
   const rootRef = useRef<HTMLElement>(null);
 
   useGSAP(

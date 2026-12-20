@@ -1,4 +1,3 @@
-import { marqueeTech } from "@/lib/data";
 import TechBadge from "./TechBadge";
 
 function Row({ items, reverse = false }: { items: string[]; reverse?: boolean }) {
@@ -20,7 +19,7 @@ function Row({ items, reverse = false }: { items: string[]; reverse?: boolean })
   );
 }
 
-export default function TechMarquee() {
+export default function TechMarquee({ items: marqueeTech }: { items: string[] }) {
   const half = Math.ceil(marqueeTech.length / 2);
   return (
     <div className="overflow-hidden py-4">

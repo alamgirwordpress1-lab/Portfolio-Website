@@ -1,10 +1,11 @@
 "use client";
 
-import { useRef, type CSSProperties } from "react";
+import { useMemo, useRef, type CSSProperties } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap } from "@/lib/gsapSetup";
 import { techIcons } from "@/lib/icons";
-import { projects, clients, type Project } from "@/lib/data";
+import { type Project } from "@/lib/data";
+import { useContent } from "@/lib/content-context";
 
 /**
  * "Sphere Wall" hero background — a full-bleed concave wall of tiles
@@ -36,17 +37,19 @@ function shot(url: string) {
   return `https://s0.wp.com/mshots/v1/${encodeURIComponent(url)}?w=480&h=360`;
 }
 
+type Client = { name: string; flag: string };
+
 type Tile = {
   az: number;
   row: number;
   kind: "project" | "client" | "tech" | "location";
   project?: Project;
-  client?: (typeof clients)[number];
+  client?: Client;
   icon?: string;
   loc?: (typeof LOCATIONS)[number];
 };
 
-const TILES: Tile[] = (() => {
+function buildTiles(projects: Project[], clients: Client[]): Tile[] {
   const out: Tile[] = [];
   let pi = 0;
   let ci = 0;
@@ -72,9 +75,11 @@ const TILES: Tile[] = (() => {
     }
   }
   return out;
-})();
+}
 
 export default function SphereWall() {
+  const { projects, clients } = useContent();
+  const TILES = useMemo(() => buildTiles(projects, clients), [projects, clients]);
   const rootRef = useRef<HTMLDivElement>(null);
   const spinRef = useRef<HTMLDivElement>(null);
 

@@ -3,7 +3,8 @@
 import { useRef } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap } from "@/lib/gsapSetup";
-import { testimonials, type Testimonial } from "@/lib/data";
+import { type Testimonial } from "@/lib/data";
+import { useContent } from "@/lib/content-context";
 import SectionHeading from "./SectionHeading";
 
 const avatarHues = [
@@ -59,6 +60,7 @@ function Card({ t, i }: { t: Testimonial; i: number }) {
 }
 
 export default function Testimonials() {
+  const { testimonials } = useContent();
   const rootRef = useRef<HTMLElement>(null);
   const doubled = [...testimonials, ...testimonials];
 

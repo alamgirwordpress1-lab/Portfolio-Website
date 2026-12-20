@@ -4,10 +4,11 @@ import { useEffect, useRef, type CSSProperties } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap } from "@/lib/gsapSetup";
 import { revealOnView } from "@/lib/viewAnim";
-import { experience, education } from "@/lib/data";
+import { useContent } from "@/lib/content-context";
 import SectionHeading from "./SectionHeading";
 
 export default function Experience() {
+  const { experience, education } = useContent();
   const rootRef = useRef<HTMLElement>(null);
 
   useGSAP(

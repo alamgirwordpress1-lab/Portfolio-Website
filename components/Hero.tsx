@@ -3,7 +3,7 @@
 import { useRef } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap, SplitText } from "@/lib/gsapSetup";
-import { stats } from "@/lib/data";
+import { useContent } from "@/lib/content-context";
 import SphereWall from "./SphereWall";
 import OrbitRing from "./OrbitRing";
 
@@ -12,6 +12,7 @@ const HERO_DELAY = 1.9;
 const roleWords = ["WordPress", "WooCommerce", "Next.js", "Headless", "Shopify", "Elementor"];
 
 export default function Hero() {
+  const { stats } = useContent();
   const rootRef = useRef<HTMLElement>(null);
 
   useGSAP(

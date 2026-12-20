@@ -3,7 +3,7 @@
 import { useRef } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap } from "@/lib/gsapSetup";
-import { journey } from "@/lib/data";
+import { useContent } from "@/lib/content-context";
 import SectionHeading from "./SectionHeading";
 
 const termLines = [
@@ -20,6 +20,7 @@ const termLines = [
 ];
 
 export default function About() {
+  const { journey } = useContent();
   const rootRef = useRef<HTMLElement>(null);
 
   useGSAP(

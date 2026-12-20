@@ -4,7 +4,7 @@ import { useRef, type CSSProperties } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap } from "@/lib/gsapSetup";
 import { revealOnView } from "@/lib/viewAnim";
-import { signatureBuilds } from "@/lib/data";
+import { useContent } from "@/lib/content-context";
 import SectionHeading from "./SectionHeading";
 
 const accentMap: Record<string, { text: string; glow: string; ring: string }> = {
@@ -15,6 +15,7 @@ const accentMap: Record<string, { text: string; glow: string; ring: string }> = 
 };
 
 export default function SignatureBuilds() {
+  const { signatureBuilds } = useContent();
   const rootRef = useRef<HTMLElement>(null);
 
   useGSAP(
