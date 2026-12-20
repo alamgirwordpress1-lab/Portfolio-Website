@@ -1,0 +1,532 @@
+{
+  "settings": {
+    "phc_name": "Md Alamgir Hossen",
+    "phc_first_name": "Alamgir",
+    "phc_role": "Senior WordPress & Next.js Developer",
+    "phc_tagline": "From pixel-perfect WordPress themes to headless Next.js platforms — I build fast, scalable websites that grow businesses.",
+    "phc_email": "alamgirwordpress1@gmail.com",
+    "phc_phone": "+880 1790-079711",
+    "phc_phone_raw": "8801790079711",
+    "phc_location": "Banasree, Dhaka, Bangladesh",
+    "phc_linkedin": "https://www.linkedin.com/in/wordpress-developer-alan/",
+    "phc_github": "https://github.com/mdalamgirhosen",
+    "phc_availability": "Available for new projects",
+    "phc_stats": "9 | + | Years of Experience\n100 | + | Projects Delivered\n50 | + | Themes, Plugins & Widgets\n6 |  | Platforms Mastered",
+    "phc_journey": "2017 | PSD / HTML → WordPress conversions\n2018 | Custom themes with ACF & meta frameworks\n2019 | Page builders — Elementor, WPBakery, Bricks\n2020 | Plugin development & WooCommerce hooks\n2022 | Gutenberg blocks, FSE & Elementor widgets\n2024 | Shopify Liquid, Webflow & WP APIs\n2026 | Headless WP + Next.js & AI-accelerated builds",
+    "phc_clients": "OMH — Online Marketing Help | 🇬🇧\nHeat Pumps 4 Pools | 🇬🇧\nAscent Energy | 🇬🇧\nSEO Agency in Essex | 🇬🇧\nKomfort | 🇬🇧\nMobileDokan24 | 🇧🇩\nGFC Fans BD | 🇧🇩\nBhalogari | 🇧🇩\nDropndot Limited | 🇧🇩\nChorne Law | 🌐\nRWD Agency | 🌐\nRonvil | 🌐\nwebtady.com | 🇧🇩",
+    "phc_marquee_tech": "WordPress\nWooCommerce\nElementor\nGutenberg\nNext.js\nReact\nGraphQL\nPHP\nLaravel\nShopify\nWebflow\nTailwind CSS\nTypeScript\nNode.js\nMySQL\nMongoDB\nSanity\nPayload CMS\nAWS\nGSAP",
+    "phc_headless_flow": "WordPress Admin | Clients keep the editor they already know — posts, pages, ACF fields, WooCommerce.\nWPGraphQL / REST API | Content exposed as clean, typed data. Blocks mapped to components.\nNext.js Frontend | React components, ISR caching, image optimization — total design freedom.\nBlazing-Fast Website | 90+ PageSpeed scores, instant navigation, SEO that ranks.",
+    "phc_modern_stacks": "Headless WordPress | WordPress → WPGraphQL → Next.js | Businesses that love the WP admin but need modern speed\nFull-Stack Commerce | Next.js + Payload CMS + PostgreSQL | E-commerce with a fully custom admin panel\nContent Platforms | Next.js + Sanity / Prismic | Blogs, marketing and content-heavy websites\nStore Builds | Shopify + Liquid themes | Fast-launch stores on the world's biggest commerce platform"
+  },
+  "posts": {
+    "pf-project": [
+      {
+        "title": "The Bulk Bag Man",
+        "menu_order": 10,
+        "meta": {
+          "_phc_url": "https://bag-man-live-six.vercel.app/",
+          "_phc_domain": "bag-man-live-six.vercel.app",
+          "_phc_desc": "Headless build for a UK aggregates supplier. A custom WordPress child theme exposes ACF fields, custom meta, menus and a Supplies post type through the REST API, and a Next.js 16 App Router frontend renders it on Vercel. Contact Form 7 submissions are proxied through a Next.js route handler, so the browser never talks to WordPress directly.",
+          "_phc_role": "Headless Architecture · WP Child Theme · Next.js Frontend",
+          "_phc_category": "Headless & Next.js",
+          "_phc_tags": "Headless WordPress\nNext.js 16\nREST API\nACF\nTypeScript\nVercel",
+          "_phc_flag": "🇬🇧"
+        }
+      },
+      {
+        "title": "Heat Pumps 4 Pools",
+        "menu_order": 20,
+        "meta": {
+          "_phc_url": "https://heatpumps4pools.com/",
+          "_phc_domain": "heatpumps4pools.com",
+          "_phc_desc": "UK e-commerce store for pool heating systems — full WooCommerce build with ongoing maintenance engineering.",
+          "_phc_role": "Developer & Maintenance Engineer",
+          "_phc_category": "E-commerce",
+          "_phc_tags": "WooCommerce\nWordPress\nPHP",
+          "_phc_flag": "🇬🇧"
+        }
+      },
+      {
+        "title": "Ascent Energy",
+        "menu_order": 30,
+        "meta": {
+          "_phc_url": "https://ascent-energy.co.uk/",
+          "_phc_domain": "ascent-energy.co.uk",
+          "_phc_desc": "UK energy e-commerce platform delivered end-to-end, from scoping to launch.",
+          "_phc_role": "Project Manager & Developer",
+          "_phc_category": "E-commerce",
+          "_phc_tags": "WooCommerce\nWordPress",
+          "_phc_flag": "🇬🇧"
+        }
+      },
+      {
+        "title": "Chorne Law",
+        "menu_order": 40,
+        "meta": {
+          "_phc_url": "https://chornelaw.com/",
+          "_phc_domain": "chornelaw.com",
+          "_phc_desc": "Law firm website with practice-area architecture, consultation flows and a professional, trust-first design.",
+          "_phc_role": "Developer",
+          "_phc_category": "Corporate",
+          "_phc_tags": "WordPress\nACF",
+          "_phc_flag": "🌐"
+        }
+      },
+      {
+        "title": "Komfort",
+        "menu_order": 50,
+        "meta": {
+          "_phc_url": "https://omhelp.co.uk/komfort/",
+          "_phc_domain": "omhelp.co.uk/komfort",
+          "_phc_desc": "Product and brand website delivered for a UK client under the OMH umbrella.",
+          "_phc_role": "Project Manager & Developer",
+          "_phc_category": "Corporate",
+          "_phc_tags": "WordPress\nElementor",
+          "_phc_flag": "🇬🇧"
+        }
+      },
+      {
+        "title": "Ronvil",
+        "menu_order": 60,
+        "meta": {
+          "_phc_url": "https://www.ronvil.com/",
+          "_phc_domain": "ronvil.com",
+          "_phc_desc": "High-volume news portal with editorial workflows and category-driven layouts.",
+          "_phc_role": "Project Manager",
+          "_phc_category": "Agency & Media",
+          "_phc_tags": "WordPress\nNews Portal",
+          "_phc_flag": "🌐"
+        }
+      },
+      {
+        "title": "RWD Agency",
+        "menu_order": 70,
+        "meta": {
+          "_phc_url": "https://rwdagency.com/",
+          "_phc_domain": "rwdagency.com",
+          "_phc_desc": "Digital agency website with service funnels and lead-generation focus.",
+          "_phc_role": "Project Manager",
+          "_phc_category": "Agency & Media",
+          "_phc_tags": "WordPress\nAgency",
+          "_phc_flag": "🌐"
+        }
+      },
+      {
+        "title": "MobileDokan24",
+        "menu_order": 80,
+        "meta": {
+          "_phc_url": "https://mobiledokan24.com/",
+          "_phc_domain": "mobiledokan24.com",
+          "_phc_desc": "Mobile device e-commerce store for the Bangladesh market with catalog-scale product management.",
+          "_phc_role": "Developer",
+          "_phc_category": "E-commerce",
+          "_phc_tags": "WooCommerce\nWordPress",
+          "_phc_flag": "🇧🇩"
+        }
+      },
+      {
+        "title": "GFC Fans BD",
+        "menu_order": 90,
+        "meta": {
+          "_phc_url": "https://gfcfansbd.com/",
+          "_phc_domain": "gfcfansbd.com",
+          "_phc_desc": "Official e-commerce channel for GFC fans in Bangladesh — brand store with nationwide ordering.",
+          "_phc_role": "Developer",
+          "_phc_category": "E-commerce",
+          "_phc_tags": "WooCommerce\nWordPress",
+          "_phc_flag": "🇧🇩"
+        }
+      },
+      {
+        "title": "SEO Agency in Essex",
+        "menu_order": 100,
+        "meta": {
+          "_phc_url": "https://seoagencyinessex.co.uk/",
+          "_phc_domain": "seoagencyinessex.co.uk",
+          "_phc_desc": "SEO agency website engineered to practice what it preaches — technical SEO and speed first.",
+          "_phc_role": "Developer",
+          "_phc_category": "Agency & Media",
+          "_phc_tags": "WordPress\nSEO",
+          "_phc_flag": "🇬🇧"
+        }
+      },
+      {
+        "title": "Patriot Insurance Group",
+        "menu_order": 110,
+        "meta": {
+          "_phc_url": "https://dsayles.com/",
+          "_phc_domain": "dsayles.com",
+          "_phc_desc": "Full-stack website build for a division of US-based Patriot Insurance Group — insurance services platform.",
+          "_phc_role": "Full-Stack Developer",
+          "_phc_category": "Corporate",
+          "_phc_tags": "WordPress\nFull-Stack",
+          "_phc_flag": "🇺🇸"
+        }
+      },
+      {
+        "title": "Yume Japanese Language School",
+        "menu_order": 120,
+        "meta": {
+          "_phc_url": "https://yumenihongo.com/",
+          "_phc_domain": "yumenihongo.com",
+          "_phc_desc": "Dhaka-based study-in-Japan consultancy — language school site with admissions guidance, from documents to visa processing.",
+          "_phc_role": "Developer",
+          "_phc_category": "Corporate",
+          "_phc_tags": "WordPress\nEducation",
+          "_phc_flag": "🇧🇩"
+        }
+      }
+    ],
+    "pf-service": [
+      {
+        "title": "Custom Theme Development",
+        "menu_order": 10,
+        "meta": {
+          "_phc_desc": "Classic themes powered by ACF and custom meta frameworks, plus modern FSE block themes — pixel-perfect from PSD, Figma, HTML or any reference URL.",
+          "_phc_icon": "theme"
+        }
+      },
+      {
+        "title": "Plugin & Block Development",
+        "menu_order": 20,
+        "meta": {
+          "_phc_desc": "Custom plugins with their own admin dashboards, Gutenberg blocks, shortcode APIs and deep WooCommerce hook customization — built to WordPress standards.",
+          "_phc_icon": "plugin"
+        }
+      },
+      {
+        "title": "Elementor Widget Development",
+        "menu_order": 30,
+        "meta": {
+          "_phc_desc": "Complex e-commerce and user-management platforms driven by custom Elementor widgets — plus expert builds in Bricks, WPBakery and Elementor Pro.",
+          "_phc_icon": "widget"
+        }
+      },
+      {
+        "title": "WooCommerce & Shopify",
+        "menu_order": 40,
+        "meta": {
+          "_phc_desc": "Conversion-focused stores: WooCommerce with surgical hook-level control, and Shopify stores with custom Liquid theme development.",
+          "_phc_icon": "cart"
+        }
+      },
+      {
+        "title": "Headless WordPress",
+        "menu_order": 50,
+        "meta": {
+          "_phc_desc": "WordPress admin your client loves, Next.js speed your users feel. WPGraphQL / REST API architectures with block-to-component rendering.",
+          "_phc_icon": "headless"
+        }
+      },
+      {
+        "title": "Full-Stack Applications",
+        "menu_order": 60,
+        "meta": {
+          "_phc_desc": "Next.js + Payload CMS + PostgreSQL for full-stack e-commerce, or Next.js + Sanity / Prismic for content and marketing platforms.",
+          "_phc_icon": "stack"
+        }
+      },
+      {
+        "title": "SEO & Performance",
+        "menu_order": 70,
+        "meta": {
+          "_phc_desc": "Technical SEO, KGR keyword research, Core Web Vitals and PageSpeed optimization — baked into every build, not bolted on after.",
+          "_phc_icon": "seo"
+        }
+      },
+      {
+        "title": "AI-Accelerated Delivery",
+        "menu_order": 80,
+        "meta": {
+          "_phc_desc": "Claude-powered workflow that converts any design or live URL into WordPress (ACF classic theme or Elementor) or Webflow — pixel-perfect, in a fraction of the time.",
+          "_phc_icon": "ai"
+        }
+      }
+    ],
+    "pf-build": [
+      {
+        "title": "Church Donation Suite",
+        "menu_order": 10,
+        "meta": {
+          "_phc_kind": "Custom WordPress Plugin",
+          "_phc_desc": "A complete donation platform in a single plugin — a Laravel-style management dashboard inside wp-admin, donation booking and full donor management, with a shortcode API that drops any flow onto any page.",
+          "_phc_tags": "Plugin Architecture\nPayments\nShortcode API\nAdmin UX",
+          "_phc_accent": "lime"
+        }
+      },
+      {
+        "title": "SEO Audit Engine",
+        "menu_order": 20,
+        "meta": {
+          "_phc_kind": "WordPress API + Google PageSpeed",
+          "_phc_desc": "An Ahrefs-style analyzer: paste any URL and get PageSpeed scores, title / meta / H1–H2 usage audits, canonical checks and KGR keyword suggestions — all inside WordPress.",
+          "_phc_tags": "WP REST API\nPageSpeed API\nKGR Research\nSaaS-style UI",
+          "_phc_accent": "violet"
+        }
+      },
+      {
+        "title": "Nearest Service Finder",
+        "menu_order": 30,
+        "meta": {
+          "_phc_kind": "Google Maps Platform",
+          "_phc_desc": "A car-service platform that geolocates the visitor and surfaces the nearest servicing centres on an interactive map, with booking built in.",
+          "_phc_tags": "Google Maps API\nGeolocation\nBooking Flow",
+          "_phc_accent": "cyan"
+        }
+      },
+      {
+        "title": "Booking Platforms",
+        "menu_order": 40,
+        "meta": {
+          "_phc_kind": "Elementor Widgets + User Management",
+          "_phc_desc": "Lawyer, insurance and real-estate booking systems powered by custom Elementor widgets, member dashboards and role-based user management.",
+          "_phc_tags": "Custom Widgets\nUser Roles\nAppointments",
+          "_phc_accent": "amber"
+        }
+      }
+    ],
+    "pf-testimonial": [
+      {
+        "title": "James Walker",
+        "menu_order": 10,
+        "meta": {
+          "_phc_role": "E-commerce Director · UK",
+          "_phc_flag": "🇬🇧",
+          "_phc_quote": "Alamgir rebuilt our WooCommerce store from the ground up. Page speed doubled, checkout issues vanished, and sales followed. The most reliable developer we've worked with.",
+          "_phc_photo": "https://randomuser.me/api/portraits/men/32.jpg"
+        }
+      },
+      {
+        "title": "Sarah Mitchell",
+        "menu_order": 20,
+        "meta": {
+          "_phc_role": "Marketing Lead · UK Agency",
+          "_phc_flag": "🇬🇧",
+          "_phc_quote": "Pixel-perfect is not a buzzword with him — the site matched our Figma to the letter, and the technical SEO work moved us onto page one for our core keywords.",
+          "_phc_photo": "https://randomuser.me/api/portraits/women/44.jpg"
+        }
+      },
+      {
+        "title": "Rahim Ahmed",
+        "menu_order": 30,
+        "meta": {
+          "_phc_role": "Founder · Electronics Retail, Dhaka",
+          "_phc_flag": "🇧🇩",
+          "_phc_quote": "Our store handles thousands of products and heavy traffic without breaking. He understands e-commerce at a level most developers simply don't.",
+          "_phc_photo": "https://randomuser.me/api/portraits/men/75.jpg"
+        }
+      },
+      {
+        "title": "David Chen",
+        "menu_order": 40,
+        "meta": {
+          "_phc_role": "Product Manager · SaaS",
+          "_phc_flag": "🌐",
+          "_phc_quote": "He took us headless — WordPress admin for the team, Next.js speed for the users. Clean architecture, clear communication, delivered on schedule.",
+          "_phc_photo": "https://randomuser.me/api/portraits/men/11.jpg"
+        }
+      },
+      {
+        "title": "Ayesha Khan",
+        "menu_order": 50,
+        "meta": {
+          "_phc_role": "Operations Manager · Services",
+          "_phc_flag": "🇧🇩",
+          "_phc_quote": "The booking system he built runs our entire operation — appointments, member roles, payments. It just works, every single day.",
+          "_phc_photo": "https://randomuser.me/api/portraits/women/68.jpg"
+        }
+      },
+      {
+        "title": "Tom Reynolds",
+        "menu_order": 60,
+        "meta": {
+          "_phc_role": "Partner · Law Firm",
+          "_phc_flag": "🇬🇧",
+          "_phc_quote": "Professional, fast, and thoughtful about what a law firm actually needs. Our consultation requests tripled within two months of launch.",
+          "_phc_photo": "https://randomuser.me/api/portraits/men/85.jpg"
+        }
+      }
+    ],
+    "pf-experience": [
+      {
+        "title": "Sr. WordPress Developer — Team Lead",
+        "menu_order": 10,
+        "meta": {
+          "_phc_company": "OMH (Online Marketing Help)",
+          "_phc_place": "UK · Remote from Dhaka",
+          "_phc_period": "Oct 2024 — Present",
+          "_phc_points": "Leading the dev team: scoping client projects, assigning builds, QA and final delivery.\nHeadless WordPress R&D — WPGraphQL + Next.js architectures and block-to-component rendering.\nWordPress API tooling and technical SEO across the client portfolio.",
+          "_phc_tags": "Team Lead\nHeadless WP\nWP API\nSEO"
+        }
+      },
+      {
+        "title": "Full Stack WordPress Developer",
+        "menu_order": 20,
+        "meta": {
+          "_phc_company": "WooXperto LLC",
+          "_phc_place": "Dhaka, Bangladesh",
+          "_phc_period": "Jan 2024 — Oct 2024",
+          "_phc_points": "Full-stack WooCommerce store builds — custom themes, checkout flows and payment integrations.\nCustom plugin and Elementor widget development for agency clients.",
+          "_phc_tags": "WooCommerce\nFull-Stack\nElementor"
+        }
+      },
+      {
+        "title": "Software Engineer",
+        "menu_order": 30,
+        "meta": {
+          "_phc_company": "Dropndot Limited",
+          "_phc_place": "New Eskaton, Dhaka",
+          "_phc_period": "Sep 2020 — Dec 2023",
+          "_phc_points": "Custom WordPress themes and plugins for international clients — ACF-driven classic themes and FSE block themes.\nComplex WooCommerce builds and custom Elementor widget development.\nFull-cycle software development in PHP (OOP), Laravel and JavaScript.",
+          "_phc_tags": "WordPress\nWooCommerce\nPHP OOP\nLaravel"
+        }
+      },
+      {
+        "title": "PHP Developer",
+        "menu_order": 40,
+        "meta": {
+          "_phc_company": "RS Software",
+          "_phc_place": "Banasree, Dhaka",
+          "_phc_period": "Jan 2019 — Dec 2020",
+          "_phc_points": "WordPress plugin development and client project delivery.\nApplication work in CodeIgniter and AngularJS.",
+          "_phc_tags": "Plugin Dev\nCodeIgniter\nAngularJS"
+        }
+      },
+      {
+        "title": "Web Developer",
+        "menu_order": 50,
+        "meta": {
+          "_phc_company": "Webtady (LT Bangladesh)",
+          "_phc_place": "Moghbazar, Dhaka",
+          "_phc_period": "May 2018 — May 2019",
+          "_phc_points": "Where it all started — converting PSD, HTML and image designs into pixel-perfect WordPress themes.\nClient sites end-to-end plus SEO and digital marketing.",
+          "_phc_tags": "PSD → WP\nHTML/CSS\nSEO"
+        }
+      }
+    ],
+    "pf-education": [
+      {
+        "title": "BSc in Computer Science & Engineering",
+        "menu_order": 10,
+        "meta": {
+          "_phc_school": "Northern University Bangladesh",
+          "_phc_year": "2021",
+          "_phc_note": "CGPA 3.03 / 4.00"
+        }
+      },
+      {
+        "title": "Diploma in Computer Engineering",
+        "menu_order": 20,
+        "meta": {
+          "_phc_school": "Tangail Polytechnic Institute",
+          "_phc_year": "2016",
+          "_phc_note": "CGPA 3.47 / 4.00"
+        }
+      },
+      {
+        "title": "Web Design & Development",
+        "menu_order": 30,
+        "meta": {
+          "_phc_school": "BASIS Institute of Technology & Management (BITM)",
+          "_phc_year": "2017",
+          "_phc_note": "Professional Certification"
+        }
+      },
+      {
+        "title": "Web Design & Development Training",
+        "menu_order": 40,
+        "meta": {
+          "_phc_school": "RR Foundation, Dhaka",
+          "_phc_year": "2017",
+          "_phc_note": "6-month intensive — HTML, CSS, JS, Bootstrap, Tailwind"
+        }
+      },
+      {
+        "title": "Google Ads Search Certification",
+        "menu_order": 50,
+        "meta": {
+          "_phc_school": "Google Skillshop",
+          "_phc_year": "2024",
+          "_phc_note": "Credential ID 105369352"
+        }
+      },
+      {
+        "title": "Google Analytics Certification",
+        "menu_order": 60,
+        "meta": {
+          "_phc_school": "Google Skillshop",
+          "_phc_year": "2024",
+          "_phc_note": "Individual Qualification · ID 105269179"
+        }
+      },
+      {
+        "title": "Google Ads Video Certification",
+        "menu_order": 70,
+        "meta": {
+          "_phc_school": "Google Skillshop",
+          "_phc_year": "2024",
+          "_phc_note": "Valid through 2030 · ID 105243379"
+        }
+      },
+      {
+        "title": "Software Engineering",
+        "menu_order": 80,
+        "meta": {
+          "_phc_school": "Udemy",
+          "_phc_year": "2024",
+          "_phc_note": "Professional Course Certificate"
+        }
+      }
+    ],
+    "pf-skill-group": [
+      {
+        "title": "WordPress Engineering",
+        "menu_order": 10,
+        "meta": {
+          "_phc_desc": "A decade deep in the WordPress core",
+          "_phc_skills": "Classic Themes + ACF\nFSE / Block Themes\nGutenberg Blocks\nPlugin Development\nCustom Post Types & Meta\nShortcode APIs\nWooCommerce Hooks\nElementor Widgets\nBricks Builder\nWPBakery\nWP REST API\nWPGraphQL"
+        }
+      },
+      {
+        "title": "Frontend",
+        "menu_order": 20,
+        "meta": {
+          "_phc_desc": "Interfaces that feel as good as they look",
+          "_phc_skills": "HTML5 / CSS3\nSCSS / SASS\nJavaScript (ES6+)\nTypeScript\nReact.js\nNext.js (App Router)\nTailwind CSS\nBootstrap\njQuery / AJAX\nGSAP + ScrollTrigger\nPixel-Perfect Conversion"
+        }
+      },
+      {
+        "title": "Backend & Data",
+        "menu_order": 30,
+        "meta": {
+          "_phc_desc": "Solid foundations under every build",
+          "_phc_skills": "PHP (OOP)\nLaravel\nCodeIgniter\nNode.js\nREST API Design\nMySQL\nMongoDB\nPostgreSQL\nPayment Gateways\nAuth & User Roles\nCron Jobs & Automation"
+        }
+      },
+      {
+        "title": "Commerce & CMS",
+        "menu_order": 40,
+        "meta": {
+          "_phc_desc": "The right platform for every business",
+          "_phc_skills": "WooCommerce\nShopify + Liquid Themes\nHeadless Commerce\nWebflow\nMagento\nPayload CMS\nSanity\nPrismic\nSite & Store Migration\nBooking & Donation Systems"
+        }
+      },
+      {
+        "title": "SEO & Growth",
+        "menu_order": 50,
+        "meta": {
+          "_phc_desc": "Built to be found",
+          "_phc_skills": "Technical SEO\nOn-Page / Off-Page\nKGR Keyword Research\nGoogle PageSpeed API\nCore Web Vitals\nSchema Markup\nGoogle Search Console\nSEO Site Audits\nGoogle Maps Integration"
+        }
+      },
+      {
+        "title": "Cloud, DevOps & Tools",
+        "menu_order": 60,
+        "meta": {
+          "_phc_desc": "Shipping and running at scale",
+          "_phc_skills": "AWS\nDigitalOcean\nMicrosoft Azure\nCI/CD Pipelines\nGitHub Actions\nVercel Deployment\nGit / GitHub\nClaude AI + MCP\nPhotoshop\nIllustrator"
+        }
+      }
+    ]
+  }
+}
