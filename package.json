@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:hostinger": "next build --webpack",
     "start": "next start"
   },
   "dependencies": {
