@@ -3,7 +3,8 @@
 import { useRef, useState } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap } from "@/lib/gsapSetup";
-import { projects, projectCategories, type Project } from "@/lib/data";
+import { projectCategories, type Project } from "@/lib/data";
+import { useContent } from "@/lib/content-context";
 import SectionHeading from "./SectionHeading";
 
 function shot(url: string) {
@@ -72,6 +73,7 @@ function ProjectCard({ p }: { p: Project }) {
 }
 
 export default function Projects() {
+  const { projects } = useContent();
   const rootRef = useRef<HTMLElement>(null);
   const [filter, setFilter] = useState<(typeof projectCategories)[number]>("All");
 

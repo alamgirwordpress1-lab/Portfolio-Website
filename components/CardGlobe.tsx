@@ -1,9 +1,10 @@
 "use client";
 
-import { useRef, type CSSProperties } from "react";
+import { useMemo, useRef, type CSSProperties } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap } from "@/lib/gsapSetup";
-import { testimonials } from "@/lib/data";
+import { type Testimonial } from "@/lib/data";
+import { useContent } from "@/lib/content-context";
 
 /**
  * "Card Globe" (animos.app) as the Contact background — a sphere of client
@@ -18,9 +19,9 @@ const RINGS: { lat: number; count: number }[] = [
   { lat: -54, count: 8 },
 ];
 
-type CardDef = { az: number; lat: number; client: (typeof testimonials)[number] };
+type CardDef = { az: number; lat: number; client: Testimonial };
 
-const CARDS: CardDef[] = (() => {
+function buildCards(testimonials: Testimonial[]): CardDef[] {
   const out: CardDef[] = [];
   let i = 0;
   for (const ring of RINGS) {
@@ -34,11 +35,13 @@ const CARDS: CardDef[] = (() => {
     }
   }
   return out;
-})();
+}
 
 const BACK_OPACITY = 0.22;
 
 export default function CardGlobe() {
+  const { testimonials } = useContent();
+  const CARDS = useMemo(() => buildCards(testimonials), [testimonials]);
   const rootRef = useRef<HTMLDivElement>(null);
   const globeRef = useRef<HTMLDivElement>(null);
 

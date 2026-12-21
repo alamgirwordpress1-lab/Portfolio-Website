@@ -14,10 +14,17 @@ import Projects from "@/components/Projects";
 import Experience from "@/components/Experience";
 import Testimonials from "@/components/Testimonials";
 import Contact from "@/components/Contact";
+import { getSiteContent } from "@/lib/cms";
+import { ContentProvider } from "@/lib/content-context";
 
-export default function Home() {
+// Re-check WordPress for new content at most every 5 minutes (ISR).
+export const revalidate = 300;
+
+export default async function Home() {
+  const content = await getSiteContent();
+
   return (
-    <>
+    <ContentProvider value={content}>
       <Preloader />
       <SmoothScroll />
       <ScrollProgress />
@@ -25,7 +32,7 @@ export default function Home() {
       <Header />
       <main className="relative noise">
         <Hero />
-        <TechMarquee />
+        <TechMarquee items={content.marqueeTech} />
         <About />
         <Services />
         <HeadlessFlow />
@@ -36,6 +43,6 @@ export default function Home() {
         <Testimonials />
         <Contact />
       </main>
-    </>
+    </ContentProvider>
   );
 }

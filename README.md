@@ -51,13 +51,21 @@ pnpm build      # production build — fully static
 ```
 app/           layout (fonts, SEO metadata), page, design tokens (globals.css), favicon
 components/    one component per section + shared pieces (Hero, SphereWall, OrbitRing, …)
-lib/           data.ts (ALL site content), gsapSetup.ts, icons.ts, viewAnim.ts
+lib/           cms.ts (WordPress content), content-context.tsx, data.ts (fallback content), gsapSetup.ts, icons.ts, viewAnim.ts
 public/        profile photo
+wordpress/     Portfolio Headless CMS plugin + seed content for the WordPress backend
 ```
 
 ## ✏️ Editing content
 
-Every word on the site lives in **[`lib/data.ts`](lib/data.ts)** — profile & contact info, services, skills, projects, experience, education, clients and testimonials. Change the data, the UI follows.
+The site is **headless WordPress**: content is edited in WordPress at **cms.alamgirhossen.online/wp-admin** → **Portfolio** menu (Projects, Services, Signature Builds, Testimonials, Experience, Education, Skill Groups and Site settings) and read through **WPGraphQL** by [`lib/cms.ts`](lib/cms.ts).
+
+- The homepage is regenerated in the background at most every **5 minutes** (ISR), so WordPress edits go live without a redeploy.
+- Use the **Order** box on each item to sort it (lower numbers first).
+- If WordPress is unreachable or a section is empty, that section falls back to the static copy in [`lib/data.ts`](lib/data.ts), so the site never breaks.
+- The GraphQL endpoint defaults to `https://cms.alamgirhossen.online/graphql`; override it with the `WORDPRESS_GRAPHQL_URL` environment variable.
+
+The WordPress side needs two plugins: **WPGraphQL** (from wordpress.org) and **Portfolio Headless CMS** ([`wordpress/portfolio-headless-cms`](wordpress/portfolio-headless-cms)), which registers the content types, fields and GraphQL schema and redirects browser visits on the CMS domain to the live site. [`wordpress/seed-content.json`](wordpress/seed-content.json) holds the original content used to fill WordPress.
 
 > Note: the testimonials shipped in this repo are **demo placeholders** (marked in the code) — swap them for real client feedback before going live.
 
